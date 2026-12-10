@@ -1,109 +1,160 @@
-## Hi there 👋
 
-<!--
-<h1 align="center">Hi, I'm Shoaib Nadeem 👋</h1>
+<!-- ================= HEADER ================= -->
 
-<h3 align="center">Aspiring AI Developer | Python | LLMs | RAG</h3>
+<div align="center">
 
-<p align="center">
-  Building practical AI-powered applications and exploring
-  the world of Large Language Models.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B65,100:087EA4&height=220&section=header&text=Shoaib%20Nadeem&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Developer%20%7C%20UI%2FUX%20Designer&descAlignY=58&descSize=18" width="100%" />
+
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+AI-Powered+Applications;Exploring+LLMs+%26+RAG+Systems;Designing+Thoughtful+User+Experiences;Learning+%7C+Building+%7C+Improving" alt="Typing SVG" />
+</a>
+
+<p>
+  <a href="https://github.com/shoaibhere-collab">
+    <img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="YOUR_BEHANCE_URL">
+    <img src="https://img.shields.io/badge/Behance-Portfolio-1769FF?style=for-the-badge&logo=behance&logoColor=white" />
+  </a>
 </p>
 
+</div>
+
 ---
+
+<!-- ================= ABOUT ================= -->
 
 ## 👨‍💻 About Me
 
-- I'm an aspiring AI Developer passionate about building AI-powered applications.
-- Interested in Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI automation.
-- Building practical projects to strengthen my development skills.
-- Currently learning AI application development and backend technologies.
+I'm **Shoaib Nadeem**, an aspiring AI Developer with a background in UI/UX Design.
 
-## 🚀 Featured Projects
+I enjoy combining design thinking with AI development to build practical, user-focused applications.
 
-### 1. Docly – AI Document Chatbot
-
-An AI-powered document assistant that allows users to upload documents and ask questions using Retrieval-Augmented Generation (RAG).
-
-**Key Features:**
-- Document-based question answering
-- RAG-powered responses
-- Context-aware conversations
-- Multilingual interaction
-
-### 2. AI Website Frontend Reconstructor
-
-A Python-based tool designed to analyze websites and reconstruct their frontend using HTML, CSS, and JavaScript.
-
-**Key Features:**
-- Website URL analysis
-- Frontend reconstruction
-- HTML, CSS, and JavaScript output
-- Editable frontend files
-
-### 3. AI Text Summarizer
-
-An AI-powered application designed to generate concise summaries from text and PDF documents.
-
-**Key Features:**
-- Text summarization
-- PDF document processing
-- AI-powered summaries
-- Simple user interface
-
-## 🛠️ Tech Stack
-
-**Languages & Development**
-
-- Python
-- HTML
-- CSS
-- JavaScript
-
-**AI & Technologies**
-
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Prompt Engineering
-- OpenAI API
-- Gemini API
-
-**Tools**
-
-- Git
-- GitHub
-- VS Code
-- Streamlit
-
-## 🌱 Currently Learning
-
-- AI Application Development
-- LLM Integration
-- RAG Architecture
-- Backend Development
-- API Integration
-
-## 🤝 Connect With Me
-
-- GitHub: https://github.com/shoaibhere-collab
-- LinkedIn: [Add your LinkedIn URL]
-- Behance: [Add your Behance URL]
+- 🤖 Exploring Large Language Models (LLMs) and Generative AI.
+- 🧠 Building applications using Retrieval-Augmented Generation (RAG).
+- 🐍 Developing AI-powered solutions with Python.
+- 🎨 Applying UI/UX principles to create intuitive interfaces.
+- 🚀 Learning by building and improving real-world projects.
 
 ---
 
-<p align="center">
-  <i>Learning, building, and improving one project at a time.</i>
+<!-- ================= TECH STACK ================= -->
+
+## 🛠️ Tech Stack
+
+### Programming & Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,react,git,github,vscode" />
 </p>
-**shoaibhere-collab/shoaibhere-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+### AI & Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <img src="https://img.shields.io/badge/LLMs-1C1C1C?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-16324F?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+</p>
+
+### Design Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai" />
+</p>
+
+---
+
+<!-- ================= PROJECTS ================= -->
+
+## 🚀 Featured Projects
+
+### 01. Docly — AI Document Chatbot
+
+An AI-powered document assistant that uses RAG to help users interact with their documents and retrieve relevant information.
+
+**Focus:** Python · LLMs · RAG · Document Processing
+
+[View Repository](https://github.com/shoaibhere-collab/Docly)
+
+---
+
+### 02. AI Text Summarizer
+
+An AI-powered application designed to generate concise summaries from text and PDF documents.
+
+**Focus:** Python · AI APIs · Text Processing
+
+[Live Demo](https://ai-text-summarizer-zeta-rust.vercel.app/) · [View Repository](https://github.com/shoaibhere-collab/ai-text-summarizer)
+
+---
+
+### 03. AI Website Frontend Reconstructor
+
+A Python-based tool designed to analyze websites and reconstruct their frontend into editable HTML, CSS, and JavaScript.
+
+**Focus:** Python · Web Scraping · HTML · CSS · JavaScript
+
+[View Repository](https://github.com/shoaibhere-collab/ai-website-frontend-reconstructor)
+
+---
+
+<!-- ================= CURRENTLY LEARNING ================= -->
+
+## 🌱 Currently Learning
+
+- Advanced LLM Application Development
+- RAG Pipelines and Vector Search
+- AI Agents and Workflow Automation
+- Backend Development and API Integration
+- Software Development Best Practices
+
+---
+
+<!-- ================= GITHUB STATS ================= -->
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=shoaibhere-collab&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shoaibhere-collab&layout=compact&theme=github_dark&hide_border=true" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=shoaibhere-collab&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+## 🤝 Let's Connect
+
+I'm interested in connecting with developers, designers, and people building innovative technology.
+
+<p align="center">
+  <a href="https://github.com/shoaibhere-collab">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href=["YOUR_LINKEDIN_URL(https://www.linkedin.com/in/shoaib-nadeem-09928a397/)>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href=["YOUR_BEHANCE_URL"](https://www.behance.net/shoaibhere1)>
+    <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" />
+  </a>
+</p>
+
+<div align="center">
+
+### 💡 Building with purpose. Designing with clarity. Developing with curiosity.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:087EA4,50:123B65,100:0D1117&height=110&section=footer" width="100%" />
+
+</div>
