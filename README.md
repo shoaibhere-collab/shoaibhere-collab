@@ -1,97 +1,150 @@
-&#x20;\<div align="center">   \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=180&section=header&text=SHOAIB%20NADEEM&fontSize=42&fontColor=FFFFFF&fontAlignY=43&desc=AI%20DEVELOPER%20%2F%20SOFTWARE%20ENGINEERING&descSize=14&descColor=58A6FF&descAlignY=65](https://capsule-render.vercel.app/api?type=rect\&color=0D1117\&height=180\&section=header\&text=SHOAIB%20NADEEM\&fontSize=42\&fontColor=FFFFFF\&fontAlignY=43\&desc=AI%20DEVELOPER%20%2F%20SOFTWARE%20ENGINEERING\&descSize=14\&descColor=58A6FF\&descAlignY=65)" width="100%" />
+&#x20;\<div align="center">
 
-**Building AI-powered software with a focus on practical engineering and thoughtful design.**
+\<img src="[https://capsule-render.vercel.app/api?type=rounded&color=0:111827,45:312E81,100:0369A1&height=220&section=header&text=Shoaib%20Nadeem&fontSize=52&fontColor=FFFFFF&fontAlignY=40&desc=AI%20Developer%20%20%7C%20%20Software%20Builder&descSize=17&descColor=BAE6FD&descAlignY=62](https://capsule-render.vercel.app/api?type=rounded\&color=0:111827,45:312E81,100:0369A1\&height=220\&section=header\&text=Shoaib%20Nadeem\&fontSize=52\&fontColor=FFFFFF\&fontAlignY=40\&desc=AI%20Developer%20%20%7C%20%20Software%20Builder\&descSize=17\&descColor=BAE6FD\&descAlignY=62)" width="100%" />
 
-[GitHub](https://github.com/shoaibhere-collab) · [LinkedIn](https://linkedin.com/in/shoaib-nadeem-09928a397/) · [Behance](YOUR_BEHANCE_URL)
+\<br/>
+
+### AI DEVELOPMENT · LLMs · RAG · FULL-STACK
+
+Building intelligent applications with a focus on useful technology and thoughtful product experiences.
+
+\<br/>
+
+
+\
+
 
 \</div>
 
 ---
 
-## About
+## 01 / ABOUT
 
-I'm Shoaib, an aspiring AI Developer with a background in UI/UX design.
+I'm **Shoaib Nadeem**, an aspiring AI Developer with a background in UI/UX design.
 
-My work sits at the intersection of software development, AI and product experience. I started with designing digital products and have been expanding into building the systems behind them.
+I began my career exploring how people interact with digital products. That experience led me towards software development, where I became interested in building the systems and functionality behind those experiences.
 
-I work with Python, JavaScript and modern web technologies to develop applications involving LLMs, document intelligence and AI-powered workflows.
+My current work focuses on Python-based development, AI integrations and applications powered by Large Language Models.
 
-I'm particularly interested in understanding how AI systems work beyond the interface — from API integration and retrieval pipelines to backend architecture and deployment.
+I enjoy working across the development process — understanding a problem, designing its experience, integrating the technology and turning it into a working application.
 
-Currently focused on building practical AI applications and strengthening my software engineering fundamentals.
+**What I'm working with**
 
-## Selected Work
-
-### 01 / Docly
-
-**AI Document Intelligence · RAG**
-
-A document-based AI assistant that uses Retrieval-Augmented Generation to retrieve relevant information and answer questions from uploaded documents.
-
-`Python` `RAG` `ChromaDB` `LLMs`
-
-[Source Code →](https://github.com/shoaibhere-collab/Docly)
+- AI-powered applications and LLM integrations
+- Retrieval-Augmented Generation (RAG)
+- Python backend development and REST APIs
+- Modern frontend development
+- Product design and user experience
 
 ---
 
-### 02 / AI Text Summarizer
+## 02 / FEATURED WORK
 
-**AI Application · Full-Stack Development**
+Selected projects showcasing my work across AI, software development and product engineering.
 
-An AI-powered application for summarizing text and PDF documents, with a web frontend and a FastAPI backend integrated with Gemini API.
+### 01. AI Text Summarizer
+
+\<sub>FULL-STACK APPLICATION · AI INTEGRATION\</sub>
+
+An AI-powered application that converts lengthy text and PDF documents into concise summaries using Google's Gemini API.
+
+The application uses a separate frontend and backend, with a deployed web interface and API service.
+
+**Stack**
 
 `React` `Vite` `Python` `FastAPI` `Gemini API`
 
-[Live Application →](https://ai-text-summarizer-zeta-rust.vercel.app/) · [Source Code →](https://github.com/shoaibhere-collab/ai-text-summarizer)
+[Live Demo ↗](https://ai-text-summarizer-zeta-rust.vercel.app/) · [GitHub Repository ↗](https://github.com/shoaibhere-collab/ai-text-summarizer)
 
 ---
 
-### 03 / Website Frontend Reconstructor
+### 02. Docly
 
-**Web Analysis · Frontend Development**
+\<sub>AI DOCUMENT INTELLIGENCE · RAG\</sub>
 
-A Python-based tool that analyzes website URLs and generates frontend files, including HTML, CSS and JavaScript.
+A document-based AI assistant that lets users ask questions about uploaded files and retrieve relevant information through a Retrieval-Augmented Generation pipeline.
+
+**Stack**
+
+`Python` `RAG` `ChromaDB` `LLMs`
+
+[GitHub Repository ↗](https://github.com/shoaibhere-collab/Docly)
+
+---
+
+### 03. Website Frontend Reconstructor
+
+\<sub>WEB ANALYSIS · FRONTEND DEVELOPMENT\</sub>
+
+A Python-based tool that analyzes website URLs and generates frontend resources, including HTML, CSS and JavaScript files.
+
+**Stack**
 
 `Python` `Streamlit` `HTML` `CSS` `JavaScript`
 
-[Source Code →](https://github.com/shoaibhere-collab/ai-website-frontend-reconstructor)
-
-## Technical Toolkit
-
-**Languages**
-
-Python · JavaScript · HTML · CSS
-
-**AI & Intelligent Systems**
-
-LLM Integration · Retrieval-Augmented Generation · Prompt Engineering · Embeddings · Semantic Search · ChromaDB · Gemini API
-
-**Frameworks & Development**
-
-React · Next.js · FastAPI · Streamlit · Vite
-
-**Tools & Design**
-
-Git · GitHub · VS Code · Figma · Tailwind CSS
-
-## Currently Exploring
-
-- Agentic AI and multi-step workflows
-- LLM application architecture
-- Retrieval pipelines and vector search
-- Backend engineering and API design
-- Reliable deployment and software development practices
-
-## Connect
-
-I'm interested in AI engineering opportunities, collaborative projects and connecting with people building useful technology.
-
-**Email:** YOUR_EMAIL_ADDRESS
-
-[LinkedIn](https://linkedin.com/in/shoaib-nadeem-09928a397/) · [GitHub](https://github.com/shoaibhere-collab) · [Behance](YOUR_BEHANCE_URL)
+[GitHub Repository ↗](https://github.com/shoaibhere-collab/ai-website-frontend-reconstructor)
 
 ---
 
+## 03 / TECHNOLOGY
+
+**LANGUAGES**
+
+\<p> \<img src="[https://skillicons.dev/icons?i=python,javascript,html,css](https://skillicons.dev/icons?i=python,javascript,html,css)" /> \</p>
+
+**FRAMEWORKS & DEVELOPMENT**
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=react,vite,fastapi,streamlit,tailwind,nextjs](https://skillicons.dev/icons?i=react,vite,fastapi,streamlit,tailwind,nextjs)" />
+\</p>
+
+**AI & INTELLIGENT SYSTEMS**
+
+`LLMs` · `RAG` · `Prompt Engineering` · `Embeddings` · `Semantic Search` · `ChromaDB` · `Gemini API`
+
+**TOOLS & DESIGN**
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma](https://skillicons.dev/icons?i=git,github,vscode,figma)" />
+\</p>
+
+---
+
+## 04 / CURRENT DIRECTION
+
+My current learning and development focus:
+
+- Agentic AI and intelligent workflows
+- LLM application architecture
+- Retrieval pipelines and vector databases
+- Backend engineering and API design
+- Building reliable AI-powered software
+
+---
+
+## 05 / DESIGN BACKGROUND
+
+Before focusing on AI development, I worked in UI/UX design.
+
+That background continues to influence how I approach software: not just whether something works, but whether it is understandable, intuitive and useful.
+
+I bring product thinking, interface design and engineering together when building applications.
+
+---
+
+## 06 / CONNECT
+
+Open to connecting with developers, designers and teams working on practical AI products.
+
 \<div align="center">
-&#x20; \<sub>Designed with intention. Built through continuous learning.\</sub>
+
+\
+
+
+\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0369A1,50:312E81,100:111827&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0369A1,50:312E81,100:111827\&height=100\&section=footer)" width="100%" />
+
+\<sub>SHOAIB NADEEM · AI DEVELOPER\</sub>
+
 \</div>
