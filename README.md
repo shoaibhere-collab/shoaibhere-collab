@@ -1,150 +1,160 @@
-&#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rounded&color=0:111827,45:312E81,100:0369A1&height=220&section=header&text=Shoaib%20Nadeem&fontSize=52&fontColor=FFFFFF&fontAlignY=40&desc=AI%20Developer%20%20%7C%20%20Software%20Builder&descSize=17&descColor=BAE6FD&descAlignY=62](https://capsule-render.vercel.app/api?type=rounded\&color=0:111827,45:312E81,100:0369A1\&height=220\&section=header\&text=Shoaib%20Nadeem\&fontSize=52\&fontColor=FFFFFF\&fontAlignY=40\&desc=AI%20Developer%20%20%7C%20%20Software%20Builder\&descSize=17\&descColor=BAE6FD\&descAlignY=62)" width="100%" />
+<!-- ================= HEADER ================= -->
 
-\<br/>
+<div align="center">
 
-### AI DEVELOPMENT · LLMs · RAG · FULL-STACK
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B65,100:087EA4&height=220&section=header&text=Shoaib%20Nadeem&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Developer%20%7C%20UI%2FUX%20Designer&descAlignY=58&descSize=18" width="100%" />
 
-Building intelligent applications with a focus on useful technology and thoughtful product experiences.
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+AI-Powered+Applications;Exploring+LLMs+%26+RAG+Systems;Designing+Thoughtful+User+Experiences;Learning+%7C+Building+%7C+Improving" alt="Typing SVG" />
+</a>
 
-\<br/>
+<p>
+  <a href="https://github.com/shoaibhere-collab">
+    <img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="YOUR_BEHANCE_URL">
+    <img src="https://img.shields.io/badge/Behance-Portfolio-1769FF?style=for-the-badge&logo=behance&logoColor=white" />
+  </a>
+</p>
 
-
-\
-
-
-\</div>
-
----
-
-## 01 / ABOUT
-
-I'm **Shoaib Nadeem**, an aspiring AI Developer with a background in UI/UX design.
-
-I began my career exploring how people interact with digital products. That experience led me towards software development, where I became interested in building the systems and functionality behind those experiences.
-
-My current work focuses on Python-based development, AI integrations and applications powered by Large Language Models.
-
-I enjoy working across the development process — understanding a problem, designing its experience, integrating the technology and turning it into a working application.
-
-**What I'm working with**
-
-- AI-powered applications and LLM integrations
-- Retrieval-Augmented Generation (RAG)
-- Python backend development and REST APIs
-- Modern frontend development
-- Product design and user experience
+</div>
 
 ---
 
-## 02 / FEATURED WORK
+<!-- ================= ABOUT ================= -->
 
-Selected projects showcasing my work across AI, software development and product engineering.
+## 👨‍💻 About Me
 
-### 01. AI Text Summarizer
+I'm **Shoaib Nadeem**, an aspiring AI Developer with a background in UI/UX Design.
 
-\<sub>FULL-STACK APPLICATION · AI INTEGRATION\</sub>
+I enjoy combining design thinking with AI development to build practical, user-focused applications.
 
-An AI-powered application that converts lengthy text and PDF documents into concise summaries using Google's Gemini API.
-
-The application uses a separate frontend and backend, with a deployed web interface and API service.
-
-**Stack**
-
-`React` `Vite` `Python` `FastAPI` `Gemini API`
-
-[Live Demo ↗](https://ai-text-summarizer-zeta-rust.vercel.app/) · [GitHub Repository ↗](https://github.com/shoaibhere-collab/ai-text-summarizer)
+- 🤖 Exploring Large Language Models (LLMs) and Generative AI.
+- 🧠 Building applications using Retrieval-Augmented Generation (RAG).
+- 🐍 Developing AI-powered solutions with Python.
+- 🎨 Applying UI/UX principles to create intuitive interfaces.
+- 🚀 Learning by building and improving real-world projects.
 
 ---
 
-### 02. Docly
+<!-- ================= TECH STACK ================= -->
 
-\<sub>AI DOCUMENT INTELLIGENCE · RAG\</sub>
+## 🛠️ Tech Stack
 
-A document-based AI assistant that lets users ask questions about uploaded files and retrieve relevant information through a Retrieval-Augmented Generation pipeline.
+### Programming & Development
 
-**Stack**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,react,git,github,vscode" />
+</p>
 
-`Python` `RAG` `ChromaDB` `LLMs`
+### AI & Technologies
 
-[GitHub Repository ↗](https://github.com/shoaibhere-collab/Docly)
+<p>
+  <img src="https://img.shields.io/badge/LLMs-1C1C1C?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-16324F?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+</p>
 
----
+### Design Tools
 
-### 03. Website Frontend Reconstructor
-
-\<sub>WEB ANALYSIS · FRONTEND DEVELOPMENT\</sub>
-
-A Python-based tool that analyzes website URLs and generates frontend resources, including HTML, CSS and JavaScript files.
-
-**Stack**
-
-`Python` `Streamlit` `HTML` `CSS` `JavaScript`
-
-[GitHub Repository ↗](https://github.com/shoaibhere-collab/ai-website-frontend-reconstructor)
-
----
-
-## 03 / TECHNOLOGY
-
-**LANGUAGES**
-
-\<p> \<img src="[https://skillicons.dev/icons?i=python,javascript,html,css](https://skillicons.dev/icons?i=python,javascript,html,css)" /> \</p>
-
-**FRAMEWORKS & DEVELOPMENT**
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=react,vite,fastapi,streamlit,tailwind,nextjs](https://skillicons.dev/icons?i=react,vite,fastapi,streamlit,tailwind,nextjs)" />
-\</p>
-
-**AI & INTELLIGENT SYSTEMS**
-
-`LLMs` · `RAG` · `Prompt Engineering` · `Embeddings` · `Semantic Search` · `ChromaDB` · `Gemini API`
-
-**TOOLS & DESIGN**
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma](https://skillicons.dev/icons?i=git,github,vscode,figma)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai" />
+</p>
 
 ---
 
-## 04 / CURRENT DIRECTION
+<!-- ================= PROJECTS ================= -->
 
-My current learning and development focus:
+## 🚀 Featured Projects
 
-- Agentic AI and intelligent workflows
-- LLM application architecture
-- Retrieval pipelines and vector databases
-- Backend engineering and API design
-- Building reliable AI-powered software
+### 01. Docly — AI Document Chatbot
 
----
+An AI-powered document assistant that uses RAG to help users interact with their documents and retrieve relevant information.
 
-## 05 / DESIGN BACKGROUND
+**Focus:** Python · LLMs · RAG · Document Processing
 
-Before focusing on AI development, I worked in UI/UX design.
-
-That background continues to influence how I approach software: not just whether something works, but whether it is understandable, intuitive and useful.
-
-I bring product thinking, interface design and engineering together when building applications.
+[View Repository](https://github.com/shoaibhere-collab/Docly)
 
 ---
 
-## 06 / CONNECT
+### 02. AI Text Summarizer
 
-Open to connecting with developers, designers and teams working on practical AI products.
+An AI-powered application designed to generate concise summaries from text and PDF documents.
 
-\<div align="center">
+**Focus:** Python · AI APIs · Text Processing
 
-\
+[Live Demo](https://ai-text-summarizer-zeta-rust.vercel.app/) · [View Repository](https://github.com/shoaibhere-collab/ai-text-summarizer)
 
+---
 
-\<br/>
+### 03. AI Website Frontend Reconstructor
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0369A1,50:312E81,100:111827&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0369A1,50:312E81,100:111827\&height=100\&section=footer)" width="100%" />
+A Python-based tool designed to analyze websites and reconstruct their frontend into editable HTML, CSS, and JavaScript.
 
-\<sub>SHOAIB NADEEM · AI DEVELOPER\</sub>
+**Focus:** Python · Web Scraping · HTML · CSS · JavaScript
 
-\</div>
+[View Repository](https://github.com/shoaibhere-collab/ai-website-frontend-reconstructor)
+
+---
+
+<!-- ================= CURRENTLY LEARNING ================= -->
+
+## 🌱 Currently Learning
+
+- Advanced LLM Application Development
+- RAG Pipelines and Vector Search
+- AI Agents and Workflow Automation
+- Backend Development and API Integration
+- Software Development Best Practices
+
+---
+
+<!-- ================= GITHUB STATS ================= -->
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=shoaibhere-collab&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shoaibhere-collab&layout=compact&theme=github_dark&hide_border=true" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=shoaibhere-collab&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+## 🤝 Let's Connect
+
+I'm interested in connecting with developers, designers, and people building innovative technology.
+
+<p align="center">
+  <a href="https://github.com/shoaibhere-collab">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="[YOUR_LINKEDIN_URL](https://www.linkedin.com/in/shoaib-nadeem-09928a397/)">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="[YOUR_BEHANCE_URL](https://www.behance.net/shoaibhere1)">
+    <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" />
+  </a>
+</p>
+
+<div align="center">
+
+### 💡 Building with purpose. Designing with clarity. Developing with curiosity.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:087EA4,50:123B65,100:0D1117&height=110&section=footer" width="100%" />
+
+</div>
